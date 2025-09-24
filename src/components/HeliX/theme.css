@@ -1,0 +1,96 @@
+/* HeliX Theme Variables */
+:root {
+  /* Base Colors */
+  --helix-primary: #00ff88;
+  --helix-secondary: #f0b90b;
+  --helix-accent: #ff6b35;
+  --helix-success: #28a745;
+  --helix-danger: #dc3545;
+  --helix-warning: #ffc107;
+  --helix-info: #17a2b8;
+  
+  /* Game Theme Colors */
+  --game-primary: var(--helix-primary);
+  --game-secondary: var(--helix-secondary);
+  --game-border: rgba(255, 255, 255, 0.1);
+  --card-bg: #231F20;
+  --game-card-bg: #231F20;
+  --text-white: #ffffff;
+  --text-muted: rgba(255, 255, 255, 0.7);
+  
+  /* Background Colors */
+  --helix-bg-main: #000000;
+  --helix-bg-panel: #1a1a1a;
+  --helix-bg-card: #231F20;
+  --helix-bg-input: #2a2a2a;
+  
+  /* Text Colors */
+  --helix-text-primary: #ffffff;
+  --helix-text-secondary: #888888;
+  --helix-text-accent: #00ff88;
+  
+  /* Border Colors */
+  --helix-border: rgba(255, 255, 255, 0.1);
+  --helix-border-light: rgba(255, 255, 255, 0.05);
+  
+  /* Component Specific */
+  --helix-game-height-sm: calc(16.125rem - 40px);
+  --helix-game-height-md: calc(23.125rem - 40px);
+  --helix-game-height-lg: calc(27.125rem - 40px);
+  
+  /* Dashboard Colors */
+  --dashboard-bg: #231F20;
+  --dashboard-border: rgba(255, 255, 255, 0.1);
+  --input-bg: rgba(0, 0, 0, 0.2);
+  --input-border: rgba(255, 255, 255, 0.1);
+  
+  /* Shared Game Variables */
+  --brand-border: rgba(255, 255, 255, 0.1);
+  --game-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  
+  /* Shadow and Effects */
+  --helix-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  --helix-glow: 0 0 10px rgba(0, 255, 136, 0.3);
+}
+
+/* Reset Game Layout */
+.helix-game-container {
+  min-height: 100vh;
+  background-color: var(--helix-bg-main);
+  color: var(--helix-text-primary);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Game Area Container Override */
+/* Removed duplicate game area styles */
+
+/* Game Controls */
+.helix-button {
+  background: var(--helix-primary);
+  color: #000000;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.helix-button:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--helix-glow);
+}
+
+/* Responsive Design */
+@media (min-width: 768px) {
+  .helix-game-area {
+    height: var(--helix-game-height-md);
+  }
+}
+
+@media (min-width: 1024px) {
+  .helix-game-area {
+    height: var(--helix-game-height-lg);
+  }
+}

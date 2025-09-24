@@ -1,0 +1,533 @@
+/* BettingDashboard Component Styles */
+
+/* Blastoff Blue Theme Color Variables */
+:root {
+  /* Background Colors */
+  --main-bg: #0a0928;
+  --panel-bg: #1b1b3f;
+  --input-bg: #1b1b3f;
+  --header-bg: #0a0928;
+  
+  /* Button Colors */
+  --primary-green: #4CAF50;
+  --secondary-orange: #E65100;
+  --toggle-red: #F44336;
+  --cashout-green: #22c55e;
+  
+  /* Text Colors */
+  --text-white: #FFFFFF;
+  --text-black: #000000;
+  --text-gray: #78909C;
+  
+  /* Border Colors */
+  --border-light-purple: #373861;
+  --border-dark: #373861;
+  --border-blue: #373861;
+  
+  /* Interactive Colors */
+  --hover-bg: #2a2a5f;
+  --glass-overlay: rgba(27, 27, 63, 0.8);
+  
+  /* Overlay Colors */
+  --lock-overlay: rgba(255, 255, 255, 0.2);
+}
+
+
+
+/* Tab Headers */
+.dashboard-tab {
+  background-color: var(--panel-bg);
+  border-color: var(--border-blue);
+  color: var(--text-white);
+}
+
+.dashboard-tab.active {
+  border-bottom-color: transparent;
+}
+
+.dashboard-tab:hover {
+  border-color: var(--border-blue) !important;
+}
+
+/* Main Dashboard Panel */
+.dashboard-panel {
+    background-color: var(--panel-bg);
+    border-color: var(--border-blue);
+}
+
+.dashboard-panel:hover {
+    border-color: var(--border-blue) !important;
+}
+
+/* Betting Panels */
+.betting-panel {
+  background-color: var(--panel-bg);
+  border-color: var(--border-blue);
+}
+
+.betting-panel:hover {
+  border-color: var(--border-blue) !important;
+}
+
+/* Input Field */
+.bet-input-container {
+    background: var(--blastoff-bg-card);
+    border: 1px solid #9a9a9a;
+    border-radius: 16px;
+    height: 41px;
+}
+
+.bet-input-container:hover {
+  border: 1px solid #9a9a9a !important;
+}
+
+.bet-input {
+  color: #ffffff;
+  background-color: transparent;
+  font-weight: 600;
+}
+
+/* Quick Bet Buttons */
+.quick-bet-button {
+  background-color: transparent;
+  border-color: var(--border-blue);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.quick-bet-button:hover {
+  transform: scale(1.1);
+  background-color: rgba(255, 255, 255, 0.1);
+  border-color: var(--border-blue) !important;
+}
+
+.quick-bet-button:visited,
+.quick-bet-button:focus,
+.quick-bet-button:active {
+  border-color: var(--border-blue) !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* Action Buttons */
+.max-button {
+  background-color: transparent;
+  border-color: #4CAF50;
+  color: #4CAF50;
+  font-weight: 600;
+}
+
+.max-button:hover {
+  transform: scale(1.05);
+  background-color: rgba(76, 175, 80, 0.1);
+  border-color: #4CAF50 !important;
+}
+
+.reset-button {
+  background-color: transparent;
+  border-color: #E65100;
+  color: #E65100;
+  font-weight: 600;
+}
+
+.reset-button:hover {
+  transform: scale(1.05);
+  background-color: rgba(230, 81, 0, 0.1);
+  border-color: #E65100 !important;
+}
+
+/* Next Bet Button */
+.next-bet-button {
+  background-color: var(--cashout-green);
+  color: var(--text-white);
+  position: relative;
+  overflow: hidden;
+  border: none;
+  outline: none;
+}
+
+.next-bet-button:focus,
+.next-bet-button:hover,
+.next-bet-button:active {
+  border: none;
+  outline: none;
+}
+
+.next-bet-button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+  animation: shiny 2s infinite;
+}
+
+.cashout-button {
+  background-color: var(--cashout-green);
+  color: var(--text-white);
+  position: relative;
+  overflow: hidden;
+}
+
+.cashout-button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+  animation: shiny 2s infinite;
+}
+
+@keyframes shiny {
+  0% {
+    left: -100%;
+  }
+  50% {
+    left: 100%;
+  }
+  100% {
+    left: 100%;
+  }
+}
+
+.bet-placed-button {
+  background-color: #64748B;
+  color: var(--text-white);
+}
+
+.cancel-bet-button {
+  background-color: var(--toggle-red);
+  color: var(--text-white);
+  border: none;
+  outline: none;
+}
+
+.cancel-bet-button:focus,
+.cancel-bet-button:hover,
+.cancel-bet-button:active {
+  border: none;
+  outline: none;
+}
+
+.cancel-bet-button.retrying {
+  background-color: #64748B;
+}
+
+/* Game Crashed Button */
+.game-crashed-button {
+  background-color: #dc2626;
+  color: var(--text-white);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Toggle Switches */
+.toggle-switch {
+  border-color: var(--toggle-red);
+}
+
+.toggle-switch.active {
+  border-color: var(--primary-green);
+  background-color: var(--primary-green);
+}
+
+.toggle-switch-handle {
+  background-color: var(--text-white);
+}
+
+/* Lucky Players Section */
+.lucky-players-container {
+  background-color: #373861;
+  border-color: var(--border-blue);
+}
+
+.lucky-players-header {
+  background-color: #373861;
+  border-color: var(--border-blue);
+}
+
+.lucky-players-container:hover {
+  border-color: var(--border-blue) !important;
+}
+
+.lucky-players-header:hover {
+  border-color: var(--border-blue) !important;
+}
+
+.lucky-players-gradient {
+  background: linear-gradient(to top, #373861, transparent);
+}
+
+/* Table Row Alternating Colors */
+.lucky-players-table tbody tr:nth-child(odd) {
+  background-color: #373861; /* Same as container */
+}
+
+.lucky-players-table tbody tr:nth-child(even) {
+  background-color: #373861; /* Same as container */
+}
+
+/* Table Text Colors */
+.lucky-players-table td {
+  color: #ffffff; /* White text for usernames and bet amounts */
+}
+
+.lucky-players-table .multiplier-value,
+.lucky-players-table .cashout-value {
+  color: #4CAF50; /* Bright green for multipliers and cashout amounts */
+}
+
+.lucky-players-table .dash-value {
+  color: #ffffff; /* White text for dashes */
+}
+
+/* Hover states */
+.lucky-players-table tbody tr:hover {
+  background-color: var(--hover-bg) !important; /* Light blue hover state */
+}
+
+.lucky-players-table tbody tr:hover td {
+  color: #ffffff !important; /* Keep text white on hover */
+}
+
+/* Lock Overlay */
+.lock-overlay {
+  background-color: var(--lock-overlay);
+}
+
+/* Text Colors */
+.text-white {
+  color: var(--text-white);
+}
+
+.text-black {
+  color: var(--text-black);
+}
+
+.text-green {
+  color: var(--primary-green);
+}
+
+/* Hover Effects */
+.hover-scale {
+  transition: all 0.3s ease-in-out;
+}
+
+.hover-scale:hover {
+  transform: scale(1.05);
+}
+
+/* Active States */
+.active-translate {
+  transition: all 0.1s ease-in-out;
+}
+
+.active-translate:active {
+  transform: translateY(1px);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .dashboard-tab {
+    font-size: 0.75rem;
+  }
+  
+  .quick-bet-button {
+    font-size: 0.75rem;
+  }
+  
+  .max-button,
+  .reset-button {
+    font-size: 0.75rem;
+  }
+}
+
+/* Animation Classes */
+.animate-button-refresh {
+  animation: buttonRefresh 0.5s ease-out;
+}
+
+@keyframes buttonRefresh {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(0.95);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* Scrollbar Styling */
+.scrollbar-sm::-webkit-scrollbar {
+  width: 4px;
+}
+
+.scrollbar-sm::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollbar-sm::-webkit-scrollbar-thumb {
+  background: var(--border-dark);
+  border-radius: 2px;
+}
+
+.scrollbar-sm::-webkit-scrollbar-thumb:hover {
+  background: #7d7d7d;
+} 
+
+/* Skin Checked Bar (Range Slider) */
+.skin-checked-bar {
+  position: relative;
+  width: 100%;
+  height: 20px;
+  margin: 8px 0;
+}
+
+.skin-checked-bar::before {
+  content: '';
+  position: absolute;
+  top: 6px;
+  left: 0;
+  width: 100%;
+  height: 8px;
+  background-color: #374151;
+  border-radius: 4px;
+}
+
+.skin-checked-bar .progress {
+  position: absolute;
+  height: 8px;
+  top: 6px;
+  background: linear-gradient(90deg, #4CAF50, #22c55e);
+  border-radius: 4px;
+  transition: width 0.2s ease;
+  pointer-events: none;
+}
+
+.skin-checked-bar input[type="range"] {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 20px;
+  opacity: 0;
+  cursor: pointer;
+  z-index: 10;
+  margin: 0;
+  padding: 0;
+}
+
+.skin-checked-bar input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  background: #ffffff;
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  border: 2px solid #4CAF50;
+}
+
+.skin-checked-bar input[type="range"]::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  background: #ffffff;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid #4CAF50;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.skin-checked-bar input[type="range"]::-moz-range-track {
+  background: transparent;
+  border: none;
+  height: 8px;
+}
+
+.skin-checked-bar .labels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8px;
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+/* New Slider Implementation */
+.slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 8px;
+  border-radius: 4px;
+  outline: none;
+}
+
+.slider-thumb::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #ffffff;
+  cursor: pointer;
+  border: 2px solid #4CAF50;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.slider-thumb::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #ffffff;
+  cursor: pointer;
+  border: 2px solid #4CAF50;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.slider-thumb::-moz-range-track {
+  background: transparent;
+  border: none;
+} 
+
+/* Simple Range Input Styling */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 8px;
+  border-radius: 4px;
+  outline: none;
+  cursor: pointer;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #ffffff;
+  cursor: pointer;
+  border: 2px solid #4CAF50;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #ffffff;
+  cursor: pointer;
+  border: 2px solid #4CAF50;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+input[type="range"]::-moz-range-track {
+  background: transparent;
+  border: none;
+} 

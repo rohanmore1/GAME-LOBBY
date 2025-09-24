@@ -1,0 +1,176 @@
+.modal-overlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.55);
+  z-index: 2000;
+}
+
+.howtoplay-modal {
+  position: fixed;
+  top: 32px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 600px;
+  max-width: 98vw;
+  background: #232323;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.45);
+  z-index: 2100;
+  color: #fff;
+  font-family: inherit;
+  overflow: hidden;
+}
+
+.howtoplay-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffb300;
+  color: #232323;
+  border-radius: 16px 16px 0 0;
+  padding: 16px 24px 12px 24px;
+  font-size: 1.18em;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.modal-close-btn {
+  background: none;
+  border: none;
+  color: #232323;
+  font-size: 1.7em;
+  cursor: pointer;
+  margin-left: 12px;
+  line-height: 1;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s;
+}
+.modal-close-btn:hover {
+  background: #e6a100;
+  color: #fff;
+}
+
+.howtoplay-video {
+  width: 100%;
+  background: #181818;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 0 0 0;
+}
+
+.howtoplay-info {
+  background: #ffb300;
+  color: #232323;
+  padding: 18px 24px 0 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 1.08em;
+  font-weight: 500;
+  border-radius: 0 0 16px 16px;
+}
+.howtoplay-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 4px;
+}
+.howtoplay-step-icon {
+  width: 44px;
+  height: 44px;
+  background: #fff;
+  color: #ff1744;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25em;
+  font-weight: 700;
+  border: 2px solid #ff1744;
+  margin-top: 2px;
+}
+.howtoplay-step-text {
+  flex: 1;
+  color: #232323;
+  font-size: 1.08em;
+  font-weight: 500;
+  margin-top: 6px;
+}
+.howtoplay-rules-link {
+  text-align: center;
+  color: #232323;
+  font-size: 1.08em;
+  font-weight: 600;
+  margin: 18px 0 8px 0;
+  text-decoration: underline;
+  cursor: pointer;
+  opacity: 0.85;
+}
+.howtoplay-rules-link:hover {
+  opacity: 1;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .howtoplay-modal {
+    width: 90vw;
+    top: 20px;
+    border-radius: 12px;
+  }
+  
+  .howtoplay-header {
+    padding: 14px 16px 10px 16px;
+    font-size: 1.1em;
+    border-radius: 12px 12px 0 0;
+  }
+  
+  .howtoplay-video {
+    padding: 0;
+  }
+  
+  .howtoplay-video iframe {
+    height: 200px;
+  }
+  
+  .howtoplay-info {
+    padding: 14px 16px 0 16px;
+    font-size: 1em;
+    border-radius: 0 0 12px 12px;
+    gap: 10px;
+  }
+  
+  .howtoplay-step {
+    gap: 12px;
+    margin-bottom: 2px;
+  }
+  
+  .howtoplay-step-icon {
+    width: 36px;
+    height: 36px;
+    font-size: 1.1em;
+    margin-top: 0;
+  }
+  
+  .howtoplay-step-text {
+    font-size: 1em;
+    margin-top: 4px;
+  }
+  
+  .howtoplay-rules-link {
+    font-size: 1em;
+    margin: 14px 0 6px 0;
+  }
+  
+  .modal-close-btn {
+    width: 28px;
+    height: 28px;
+    font-size: 1.5em;
+    margin-left: 8px;
+  }
+}

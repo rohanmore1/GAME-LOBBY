@@ -1,0 +1,99 @@
+/* GameInstructions.css - Original styling for game instructions component */
+.game-instructions-container {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 16px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.game-instructions-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.game-instructions-tab {
+  padding: 12px 16px;
+  background: none;
+  border: none;
+  color: #888;
+  font-weight: 500;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.game-instructions-tab.active {
+  color: #ffffff;
+  border-bottom-color: #00ff88;
+}
+
+.game-instructions-tab:hover {
+  color: #ffffff;
+}
+
+.game-instructions-content {
+  color: #ffffff;
+  line-height: 1.6;
+}
+
+.game-instructions-section {
+  margin-bottom: 20px;
+}
+
+.game-instructions-section h3 {
+  color: #00ff88;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.game-instructions-section p {
+  margin-bottom: 8px;
+  opacity: 0.9;
+}
+
+.game-instructions-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.game-instructions-list li {
+  padding: 4px 0;
+  position: relative;
+  padding-left: 20px;
+}
+
+.game-instructions-list li::before {
+  content: "•";
+  color: #00ff88;
+  position: absolute;
+  left: 0;
+  font-weight: bold;
+}
+
+.game-instructions-highlight {
+  background: rgba(0, 255, 136, 0.1);
+  padding: 2px 6px;
+  border-radius: 4px;
+  color: #00ff88;
+  font-weight: 500;
+}
+
+.game-instructions-warning {
+  background: rgba(255, 193, 7, 0.1);
+  border: 1px solid rgba(255, 193, 7, 0.3);
+  border-radius: 8px;
+  padding: 12px;
+  margin: 12px 0;
+  color: #ffc107;
+}
+
+.game-instructions-warning::before {
+  content: "⚠️ ";
+  margin-right: 8px;
+}

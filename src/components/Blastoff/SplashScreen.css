@@ -1,0 +1,271 @@
+.splash-screen-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 9999;
+  background-color: #1A1A33;
+}
+
+/* Loading Page Styles */
+.splash-screen {
+  width: 100vw;
+  height: 100vh;
+  background-color: #1A1A33;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Montserrat', sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  overflow: hidden;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10000;
+  animation: splashFadeIn 0.5s ease-in;
+}
+
+.splash-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  width: 100%;
+  max-width: 100vw;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+/* Logo Section */
+.logo-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo-background {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 200px;
+  height: 120px;
+}
+
+.helix-logo {
+  width: 300px !important;
+  height: 150px !important;
+  /* filter: drop-shadow(0 0 10px rgba(255, 0, 51, 0.3)); */
+}
+
+/* App Title */
+.app-title {
+  color: #FFFFFF;
+  font-size: 48px;
+  font-weight: 900;
+  margin: 0;
+  text-align: center;
+  text-shadow:
+    2px 2px 0px #FF0033,
+    4px 4px 0px rgba(0, 0, 0, 0.3);
+  letter-spacing: 2px;
+  line-height: 1;
+}
+
+/* App Logo */
+.app-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 0 15px rgba(255, 0, 51, 0.4));
+  animation: splashLogoFloat 3s ease-in-out infinite;
+}
+
+/* Loading Bar Container */
+.loading-bar-container {
+  width: 300px;
+  height: 6px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 3px;
+  overflow: hidden;
+  position: relative;
+}
+
+.loading-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #FF0033 0%, #FF3366 50%, #FF0033 100%);
+  border-radius: 3px;
+  box-shadow: 0 0 10px rgba(255, 0, 51, 0.6);
+  transition: width 0.1s ease;
+  position: relative;
+}
+
+.loading-bar::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.3) 50%, transparent 100%);
+  animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* Version Text */
+.version-text {
+  color: #FFFFFF;
+  font-size: 14px;
+  font-weight: 400;
+  margin: 0;
+  opacity: 0.8;
+  letter-spacing: 1px;
+}
+
+
+/* Animations */
+@keyframes splashFadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes splashLogoFloat {
+
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+@keyframes splashTextGlow {
+  from {
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.8), 0 0 20px rgba(255, 255, 255, 0.3);
+  }
+
+  to {
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.8), 0 0 30px rgba(255, 255, 255, 0.6), 0 0 40px rgba(255, 68, 68, 0.4);
+  }
+}
+
+@keyframes splashRedPulse {
+
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.8;
+    transform: scale(1.1);
+  }
+}
+
+@keyframes splashSpin {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes splashTextPulse {
+  from {
+    opacity: 0.7;
+    transform: scale(1);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+}
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .splash-content {
+    gap: 30px;
+    padding: 0 15px;
+  }
+
+  .logo-background {
+    width: 160px;
+    height: 96px;
+  }
+
+  .helix-logo {
+    width: 140px;
+    height: 68px;
+  }
+
+  .app-logo {
+    width: 100%;
+    height: 100%;
+  }
+
+  .loading-bar-container {
+    width: 250px;
+  }
+
+  .version-text {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .splash-content {
+    gap: 25px;
+    padding: 0 10px;
+  }
+
+  .logo-background {
+    width: 140px;
+    height: 84px;
+  }
+
+  .helix-logo {
+    width: 120px;
+    height: 58px;
+  }
+
+  .app-logo {
+    width: 100%;
+    height: 100%;
+  }
+
+  .loading-bar-container {
+    width: 200px;
+    height: 5px;
+  }
+
+  .version-text {
+    font-size: 11px;
+  }
+}

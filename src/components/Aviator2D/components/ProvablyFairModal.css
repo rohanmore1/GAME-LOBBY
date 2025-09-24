@@ -1,0 +1,640 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+.modal-overlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.55);
+  z-index: 2000;
+}
+
+.provably-modal {
+  position: fixed;
+  top: 32px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 792px;
+  max-width: 98vw;
+  background: #292929;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.45);
+  z-index: 2100;
+  color: #d1d1d1;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  overflow: hidden;
+}
+@media (max-width: 900px) {
+  .provably-modal {
+    width: 98vw;
+    min-width: unset;
+    padding: 0;
+  }
+  .provably-section, .provably-section-server {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}
+
+.provably-header,
+.provably-section,
+.provably-section-server,
+.provably-label,
+.provably-desc,
+.provably-seed-pill,
+.provably-seed-box,
+.provably-footer {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+}
+
+.provably-header {
+  display: flex;
+  align-items: center;
+  background: #363636;
+  color: #fff;
+  border-radius: 12px 12px 0 0;
+  padding: 12px 18px 10px 18px;
+  font-size: 1.08em;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  position: relative;
+}
+.provably-header span {
+  flex: 1;
+}
+.provably-link {
+  color: #ff1744;
+  font-size: 0.98em;
+  font-weight: 400;
+  margin-left: auto;
+  margin-right: 28px;
+  cursor: pointer;
+  text-decoration: underline;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.provably-link-icon {
+  font-size: 1em;
+  margin-right: 2px;
+}
+.modal-close-btn {
+  background: none;
+  border: none;
+  color: #aaa;
+  font-size: 1.3em;
+  cursor: pointer;
+  margin-left: 12px;
+  line-height: 1;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s;
+}
+.modal-close-btn:hover {
+  background: #333;
+  color: #fff;
+}
+
+.provably-section {
+  padding: 16px 18px 0 18px;
+  background: #232323;
+  color: #d1d1d1;
+}
+.provably-section-client {
+  border-bottom: none;
+  border-radius: 0 0 0 0;
+}
+.provably-section-server {
+  padding-top: 16px;
+  padding-bottom: 0;
+  color: #d1d1d1;
+}
+.provably-label {
+  color: #d1d1d1;
+  font-size: 0.98em;
+  font-weight: 400;
+  margin-bottom: 2px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.provably-icon {
+  font-size: 1.1em;
+  margin-right: 6px;
+}
+.provably-desc {
+  color: #d1d1d1;
+  font-size: 0.92em;
+  margin-bottom: 10px;
+  font-weight: 400;
+}
+.provably-seed-pills {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.provably-seed-pill {
+  display: flex;
+  align-items: center;
+  background: #181818;
+  border-radius: 18px;
+  padding: 10px 14px;
+  gap: 12px;
+  margin-bottom: 0;
+  font-size: 0.98em;
+  font-weight: 400;
+  min-height: 36px;
+  cursor: pointer;
+  color: #d1d1d1;
+}
+.provably-seed-pill.selected {
+  border: 2px solid #1ed760;
+}
+.provably-seed-pill.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.provably-radio-green {
+  width: 18px;
+  height: 18px;
+  min-width: 18px;
+  min-height: 18px;
+  max-width: 18px;
+  max-height: 18px;
+  border-radius: 50%;
+  border: 2px solid #1ed760;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 6px;
+  background: #181818;
+  box-sizing: border-box;
+}
+.provably-radio-dot {
+  width: 8px;
+  height: 8px;
+  background: #1ed760;
+  border-radius: 50%;
+}
+.provably-radio-grey {
+  width: 18px;
+  height: 18px;
+  min-width: 18px;
+  min-height: 18px;
+  max-width: 18px;
+  max-height: 18px;
+  border-radius: 50%;
+  border: 2px solid #888;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 6px;
+  background: #181818;
+  box-sizing: border-box;
+}
+.provably-seed-box {
+  background: #111;
+  color: #d1d1d1;
+  border-radius: 18px;
+  padding: 4px 12px;
+  font-family: 'Inter', monospace, sans-serif;
+  font-size: 0.98em;
+  margin-left: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 28px;
+  font-weight: 400;
+}
+.provably-seed-box.disabled {
+  background: #222;
+  color: #888;
+}
+.provably-seed-mono {
+  font-family: 'Inter', monospace, sans-serif;
+  font-size: 0.98em;
+  color: #d1d1d1;
+  font-weight: 400;
+}
+.provably-seed-pill.disabled .provably-seed-mono {
+  color: #888;
+}
+.provably-copy {
+  background: none;
+  border: none;
+  color: #d1d1d1;
+  font-size: 1em;
+  cursor: pointer;
+  margin-left: 6px;
+  border-radius: 6px;
+  padding: 2px 4px;
+  transition: background 0.15s;
+  display: flex;
+  align-items: center;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+}
+.provably-copy:disabled {
+  color: #666;
+  cursor: not-allowed;
+}
+.provably-copy:hover:not(:disabled) {
+  background: #333;
+}
+.provably-change {
+  background: #222;
+  color: #666;
+  border: none;
+  border-radius: 8px;
+  padding: 2px 10px;
+  font-size: 0.92em;
+  font-weight: 400;
+  margin-left: 6px;
+  cursor: not-allowed;
+  min-height: 24px;
+  font-family: 'Inter', sans-serif;
+}
+.provably-divider {
+  height: 2px;
+  background: #363636;
+  margin: 0 0 0 0;
+}
+.provably-section-server .provably-seed-box.server {
+  background: #111;
+  color: #d1d1d1;
+  border-radius: 18px;
+  padding: 6px 12px;
+  font-family: 'Inter', monospace, sans-serif;
+  font-size: 0.98em;
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  justify-content: flex-start;
+  min-height: 28px;
+  font-weight: 400;
+  margin-bottom: 24px;
+}
+.provably-footer {
+    background: #363636;
+    color: #868b8d;
+    font-size: 0.98em;
+    text-align: center;
+    padding: 20px;
+    height: 63px;
+    /* padding: 44px; */
+    border-radius: 0 0 12px 12px;
+    margin-top: 0;
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    /* width: 100%; */
+    box-sizing: border-box;
+    padding-bottom: 10px;
+}
+.provably-modal > :last-child {
+  margin-bottom: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+.provably-info-popup-overlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  z-index: 999999;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0,0,0,0.55);
+}
+.provably-info-popup-backdrop {
+  display: none;
+}
+.provably-info-popup {
+  position: fixed;
+  top: 5vh;
+  left: 50%;
+  transform: translateX(-50%, 0);
+  width: 90vw;
+  height: 90vh;
+  min-width: 320px;
+  min-height: 400px;
+  background: #4d5e39;
+  border-radius: 18px;
+  color: #fff;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.45);
+  overflow-y: auto;
+  z-index: 1000000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 0;
+  margin: 0;
+}
+.provably-info-header {
+  background: transparent;
+  color: #fff;
+  font-size: 1.5em;
+  font-weight: 700;
+  border-radius: 0;
+  padding: 32px 0 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  width: 100%;
+}
+.provably-info-header span {
+  flex: 1;
+  text-align: center;
+  font-size: 1.3em;
+  font-weight: 700;
+  color: #fff;
+}
+.provably-info-content {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 32px 32px 32px;
+  background: transparent;
+  color: #fff;
+  font-size: 1.08em;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+@media (max-width: 950px) {
+  .provably-info-popup {
+    width: 98vw;
+    min-width: unset;
+    padding: 0;
+  }
+  .provably-info-content {
+    padding: 0 10px 20px 10px;
+  }
+}
+.provably-info-shield {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 4em;
+  color: #7ed957;
+  margin-top: 24px;
+  margin-bottom: 12px;
+}
+.provably-info-title {
+  text-align: center;
+  font-size: 1.5em;
+  font-weight: 700;
+  margin-bottom: 18px;
+  color: #fff;
+}
+.provably-info-desc {
+  background: rgba(0,0,0,0.18);
+  color: #fff;
+  border-radius: 8px;
+  padding: 18px 24px;
+  margin-bottom: 32px;
+  text-align: center;
+  font-size: 1.12em;
+}
+.provably-info-section {
+  background: transparent;
+  border-radius: 6px;
+  padding: 0;
+  margin-bottom: 0;
+  width: 100%;
+}
+.provably-info-section-dark {
+  background: transparent;
+}
+.provably-info-how {
+  text-align: center;
+  font-size: 1.18em;
+  font-weight: 700;
+  margin-bottom: 18px;
+  color: #fff;
+  margin-top: 12px;
+}
+.provably-info-quick {
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: #fff;
+}
+.provably-info-quickdesc {
+  margin-bottom: 18px;
+  color: #fff;
+}
+.provably-info-more {
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: #fff;
+}
+.provably-info-moredetail {
+  margin-bottom: 24px;
+  color: #fff;
+}
+.provably-info-diagram {
+  margin: 0 auto 24px auto;
+  padding: 0;
+  text-align: center;
+}
+.provably-info-diagram-row {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 32px;
+  margin-bottom: 8px;
+}
+.provably-info-diagram-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: rgba(0,0,0,0.18);
+  border-radius: 6px;
+  padding: 12px 18px 8px 18px;
+  color: #fff;
+  font-size: 1.6em;
+  min-width: 70px;
+  min-height: 70px;
+  margin-bottom: 0;
+}
+.provably-info-diagram-block div {
+  font-size: 0.9em;
+  margin-top: 8px;
+  color: #fff;
+  font-family: 'Inter', monospace, sans-serif;
+}
+.provably-info-diagram-plus {
+  font-size: 1.5em;
+  color: #fff;
+  margin-bottom: 8px;
+}
+.provably-info-diagram-merge {
+  font-size: 1.1em;
+  color: #fff;
+  margin-bottom: 4px;
+}
+.provably-info-diagram-arrow {
+  font-size: 2em;
+  color: #fff;
+  margin-bottom: 4px;
+}
+.provably-info-diagram-sha {
+  font-size: 1em;
+  color: #fff;
+  margin-bottom: 4px;
+  font-weight: 700;
+}
+.provably-info-diagram-hash {
+  background: rgba(0,0,0,0.18);
+  color: #fff;
+  border-radius: 6px;
+  padding: 10px 18px;
+  font-family: 'Inter', monospace, sans-serif;
+  font-size: 0.98em;
+  margin: 0 auto 8px auto;
+  display: inline-block;
+  text-align: left;
+  word-break: break-all;
+}
+.provably-info-diagram-result {
+  background: rgba(0,0,0,0.18);
+  color: #fff;
+  border-radius: 6px;
+  padding: 10px 18px;
+  font-size: 1.1em;
+  font-weight: 700;
+  margin: 0 auto 18px auto;
+  display: inline-block;
+}
+.provably-info-howcheck {
+  text-align: center;
+  font-size: 1.12em;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #fff;
+  margin-top: 18px;
+}
+.provably-info-checklist {
+  color: #fff;
+  font-size: 0.98em;
+  margin-bottom: 0;
+  padding-bottom: 8px;
+}
+.provably-info-checklist div {
+  margin-bottom: 4px;
+}
+
+/* Additional Responsive Design */
+@media (max-width: 600px) {
+  .provably-modal {
+    width: 90vw;
+    top: 20px;
+    border-radius: 12px;
+  }
+  
+  .provably-header {
+    padding: 12px 14px 8px 14px;
+    font-size: 1em;
+    border-radius: 12px 12px 0 0;
+  }
+  
+  .provably-link {
+    font-size: 0.9em;
+    margin-right: 20px;
+  }
+  
+  .provably-section {
+    padding: 12px 14px 0 14px;
+  }
+  
+  .provably-section-server {
+    padding-top: 12px;
+  }
+  
+  .provably-label {
+    font-size: 0.9em;
+  }
+  
+  .provably-desc {
+    font-size: 0.85em;
+    margin-bottom: 8px;
+  }
+  
+  .provably-seed-pills {
+    gap: 8px;
+  }
+  
+  .provably-seed-pill {
+    padding: 8px 12px;
+    font-size: 0.9em;
+    gap: 10px;
+  }
+  
+  .provably-radio-green {
+    width: 16px;
+    height: 16px;
+    min-width: 16px;
+    min-height: 16px;
+    max-width: 16px;
+    max-height: 16px;
+    margin-right: 4px;
+  }
+  
+  .provably-radio-dot {
+    width: 6px;
+    height: 6px;
+  }
+  
+  .provably-seed-box {
+    padding: 3px 10px;
+    font-size: 0.9em;
+    margin-left: 8px;
+    gap: 4px;
+  }
+  
+  .provably-seed-mono {
+    font-size: 0.9em;
+  }
+  
+  .provably-copy {
+    font-size: 0.9em;
+    margin-left: 4px;
+    padding: 1px 3px;
+  }
+  
+  .provably-change {
+    padding: 1px 8px;
+    font-size: 0.85em;
+    margin-left: 4px;
+    min-height: 20px;
+  }
+  
+  .provably-section-server .provably-seed-box.server {
+    padding: 4px 10px;
+    font-size: 0.9em;
+    margin-top: 8px;
+    gap: 4px;
+    margin-bottom: 20px;
+  }
+  
+  .provably-footer {
+    font-size: 0.9em;
+    padding: 16px;
+    height: auto;
+    min-height: 50px;
+  }
+  
+  .modal-close-btn {
+    width: 24px;
+    height: 24px;
+    font-size: 1.2em;
+    margin-left: 8px;
+  }
+} 

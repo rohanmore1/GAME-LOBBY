@@ -1,0 +1,57 @@
+/* GameHistory.css - HeliX Black Theme */
+@import './theme.css';
+
+.game-history-container {
+  background: var(--card-bg);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--helix-border);
+}
+
+.game-history-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  color: var(--helix-text-primary);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.game-history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.game-history-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  background: var(--helix-bg-panel);
+  border-radius: 8px;
+  border: 1px solid var(--helix-border);
+}
+
+.game-history-multiplier {
+  font-weight: 600;
+  color: var(--helix-text-accent);
+}
+
+.game-history-time {
+  color: var(--helix-text-secondary);
+  font-size: 12px;
+}
+
+.game-history-king {
+  width: 16px;
+  height: 16px;
+}
+
+.game-history-timer {
+  width: 16px;
+  height: 16px;
+}

@@ -1,0 +1,55 @@
+/* GameHistory.css - Blastoff Blue Theme */
+.game-history-container {
+  background: var(--panel-bg);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--border-blue);
+}
+
+.game-history-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  color: var(--text-white);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.game-history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.game-history-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  background: var(--main-bg);
+  border-radius: 8px;
+  border: 1px solid var(--border-blue);
+}
+
+.game-history-multiplier {
+  font-weight: 600;
+  color: var(--primary-green);
+}
+
+.game-history-time {
+  color: var(--text-gray);
+  font-size: 12px;
+}
+
+.game-history-king {
+  width: 16px;
+  height: 16px;
+}
+
+.game-history-timer {
+  width: 16px;
+  height: 16px;
+}

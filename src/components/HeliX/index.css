@@ -1,0 +1,17 @@
+@import "./tailwind.css";
+@import "./fonts.css";
+@import "./global.css";
+
+body {
+    background-color: #000000;
+    font-family: "Montserrat", sans-serif;
+}
+
+.theme-aviator {
+    background-color: #000000;
+}
+
+.content-wrapper {
+    background-color: #000000;
+    min-height: 100vh;
+}

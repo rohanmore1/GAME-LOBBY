@@ -1,0 +1,44 @@
+/* Footer */
+.footer {
+  background: #1a1a2e;
+  color: white;
+  padding: 1rem 0;
+  text-align: center;
+  margin-top: auto;
+}
+
+.footer p {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .footer {
+    padding: 0.8rem 0;
+  }
+  
+  .footer p {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer {
+    padding: 0.6rem 0;
+  }
+  
+  .footer p {
+    font-size: 0.75rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .footer {
+    padding: 0.5rem 0;
+  }
+  
+  .footer p {
+    font-size: 0.7rem;
+  }
+} 

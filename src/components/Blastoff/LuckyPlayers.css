@@ -1,0 +1,49 @@
+/* LuckyPlayers.css - Lucky Players component styles */
+
+.lucky-players-table {
+  /* Table body styles */
+}
+
+.lucky-player-row {
+  font-weight: 600;
+  color: #FFFFFF;
+  background-color: #1a1a1a;
+}
+
+.lucky-player-row:hover {
+  background-color: #2a2a2a;
+}
+
+.lucky-player-username {
+  width: 0.5rem;
+  padding: 0.5rem 1rem;
+}
+
+.lucky-player-amount {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.5rem 1rem;
+}
+
+.lucky-player-coin {
+  width: 1rem;
+  height: 1rem;
+}
+
+.lucky-player-multiplier {
+  padding: 0.5rem 1rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.lucky-player-payout {
+  padding: 0.5rem 1rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.lucky-player-green {
+  color: #4CAF50;
+  font-weight: 900;
+} 

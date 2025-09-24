@@ -1,0 +1,127 @@
+.network-popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.network-popup-content {
+  background: #1a1a1a;
+  border: 2px solid #333;
+  border-radius: 16px;
+  padding: 32px;
+  text-align: center;
+  max-width: 400px;
+  width: 90%;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+  animation: slideUp 0.3s ease-out;
+}
+
+.network-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.network-popup h3 {
+  color: #fff;
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0 0 16px 0;
+}
+
+.network-popup p {
+  color: #ccc;
+  font-size: 16px;
+  line-height: 1.5;
+  margin: 0 0 24px 0;
+}
+
+.network-popup-button {
+  background: #1ed760;
+  color: #000;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.network-popup-button:hover {
+  background: #1fdb63;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(30, 215, 96, 0.3);
+}
+
+.network-popup-button:active {
+  transform: translateY(0);
+}
+
+/* Specific styles for offline popup */
+.offline-popup .network-popup-content {
+  border-color: #ff4444;
+}
+
+.offline-popup .network-icon {
+  color: #ff4444;
+}
+
+/* Specific styles for slow connection popup */
+.slow-connection-popup .network-popup-content {
+  border-color: #ffaa00;
+}
+
+.slow-connection-popup .network-icon {
+  color: #ffaa00;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px) scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Responsive design */
+@media (max-width: 480px) {
+  .network-popup-content {
+    padding: 24px;
+    margin: 20px;
+  }
+  
+  .network-popup h3 {
+    font-size: 20px;
+  }
+  
+  .network-popup p {
+    font-size: 14px;
+  }
+  
+  .network-icon {
+    font-size: 40px;
+  }
+}
+
+

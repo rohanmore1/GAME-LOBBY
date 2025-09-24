@@ -1,0 +1,138 @@
+/* Blastoff Game Container Styles - Blue Theme */
+.blastoff-game-container {
+  min-height: 100vh;
+  background: var(--main-bg);
+  color: var(--text-white);
+  font-family: 'Montserrat', sans-serif;
+  padding: 0;
+  margin: 0;
+  overflow-x: hidden;
+}
+
+/* Main theme container */
+.theme-aviator {
+  background-color: var(--main-bg) !important;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Content wrapper */
+.content-wrapper {
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+  overflow-y: visible;
+}
+
+/* Main layout container */
+.main-layout {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  max-width: min(80rem, 100vw);
+  margin-left: auto;
+  margin-right: auto;
+  box-sizing: border-box;
+}
+
+/* Game area section - contains GameArea and GameInstructions */
+.game-area-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  height: 100%;
+}
+
+/* Mobile Game Instructions - only visible under 800px */
+.game-instructions-mobile {
+  display: block;
+  width: 100%;
+  padding: 0.5rem;
+}
+
+/* Mobile Game Instructions - only visible under 900px */
+.game-instructions-mobile {
+  display: block;
+  width: 100%;
+  padding: 0.5rem;
+}
+
+/* Desktop Game Instructions - only visible above 900px */
+.game-instructions-desktop {
+  display: none;
+}
+
+@media (min-width: 640px) {
+  .main-layout {
+    padding: 0.75rem;
+  }
+}
+
+@media (min-width: 900px) {
+  .main-layout {
+    display: grid;
+    grid-template-rows: 1fr;
+    grid-template-columns: 1fr 1fr;
+    padding: 1rem;
+  }
+  
+  .game-area-section {
+    height: 100%;
+  }
+  
+  .game-instructions-mobile {
+    display: none;
+  }
+  
+  .game-instructions-desktop {
+    display: block;
+  }
+}
+
+/* Under 900px: Game area takes 100% width, betting dashboard below */
+@media (max-width: 899px) {
+  .main-layout {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+  
+  .game-area-section {
+    width: 100%;
+  }
+}
+
+@media (min-width: 1024px) {
+  .main-layout {
+    padding: 0.8rem;
+  }
+}
+
+/* Loading Spinner */
+.blastoff-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: var(--main-bg);
+  color: var(--text-white);
+  font-size: 18px;
+}
+
+/* Splash Screen */
+.blastoff-splash-screen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: var(--glass-overlay);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}

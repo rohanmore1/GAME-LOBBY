@@ -1,0 +1,8 @@
+@import "./tailwind.css";
+@import "./fonts.css";
+@import "./global.css";
+
+body {
+
+    background-color: #0a0928;
+}
